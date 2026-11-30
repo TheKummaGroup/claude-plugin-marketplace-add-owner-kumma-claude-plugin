@@ -1,0 +1,20 @@
+{
+  "name": "kumma",
+  "owner": {
+    "name": "The Kumma Group",
+    "url": "https://thekumma.com/"
+  },
+  "metadata": {
+    "description": "Official Claude plugins from The Kumma Group, Cape Town: luxury travel, Kumma Keys membership and hospitality investment."
+  },
+  "plugins": [
+    {
+      "name": "kumma-keys-concierge",
+      "source": "./plugins/kumma-keys-concierge",
+      "description": "Kumma Keys AI Travel Concierge: plan South African and global trips, see live Kumma Keys stays and member deals, compare membership tiers, and send a ready-made request to Kumma's human concierge. Also answers investor and franchise questions about The Kumma Group.",
+      "version": "1.0.0",
+      "category": "travel",
+      "keywords": ["travel", "concierge", "south-africa", "cape-town", "luxury-travel", "hotels", "membership", "hospitality", "investment"]
+    }
+  ]
+}

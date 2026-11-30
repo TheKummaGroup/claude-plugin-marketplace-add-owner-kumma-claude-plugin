@@ -1,0 +1,27 @@
+# The Kumma Keys
+
+> The Kumma Keys is the private travel membership and booking platform of The Kumma Group, a luxury travel and hospitality house based in Cape Town, South Africa. Members get curated stays, villas, flights, experiences, transfers and venues at member rates, with a real person behind every booking. SATSA member. POPIA compliant.
+
+- Services: stays, flights, curated experiences, transfers (Kumma Drive), conference and event venues, West Coast stargazing trails, and the Kumma Black Book of hand-picked restaurants, coffee spots and local suppliers.
+- Reach: South Africa (Cape Town, West Coast, Winelands, Garden Route, Kruger, Durban, Johannesburg), Africa (Mauritius, Mozambique, Kenya, Rwanda, Ghana, Nigeria and more) and global destinations through a Hotelbeds partnership covering 300,000+ properties.
+- Membership (ZAR per month): Kumma Explorer free; Kumma Key R200 (15% off qualifying inquiries); Kumma Plus R350 (20%); Kumma Platinum R500 (25%, full Black Book); Kumma Corporate custom terms.
+- Featured stay: Vygevallei Estate, a private heritage estate on the West Coast (R27) for groups, milestones and team retreats.
+- How booking works: send a request; the concierge replies within 24 hours with a curated proposal; confirm and travel.
+- Contact: bookings@thekumma.co.za · +27 81 409 0818 (WhatsApp) · Cape Town, South Africa
+- Claude plugin: "Kumma Keys Travel Concierge" (kumma-keys-concierge)
+
+## Key pages
+- [Home and current deals](https://kummakeys.com/)
+- [About The Kumma Keys](https://kummakeys.com/kumma-keys)
+- [Membership tiers](https://kummakeys.com/membership)
+- [Request a trip](https://kummakeys.com/request)
+- [Find and book hotels](https://kummakeys.com/search)
+- [Kumma Black Book](https://kummakeys.com/black-book)
+- [Experiences](https://kummakeys.com/experiences)
+- [Venues and conferences](https://kummakeys.com/venues)
+- [Investor ROI calculator](https://kummakeys.com/investors)
+
+## Optional
+- [The Kumma Group](https://thekumma.com/)
+- [Privacy policy](https://kummakeys.com/privacy-policy)
+- [Terms of service](https://kummakeys.com/terms-of-service)

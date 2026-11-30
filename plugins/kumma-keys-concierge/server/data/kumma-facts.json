@@ -1,0 +1,126 @@
+{
+  "_meta": {
+    "retrieved": "2026-11-30",
+    "note": "Snapshot of public information on thekumma.com, kummakeys.com and kummacademy.com. Live tools fetch the current pages; this snapshot is the fallback when a page cannot be reached. Prices, deals and projections change: always prefer live data and say which you used.",
+    "sources": [
+      "https://thekumma.com/",
+      "https://kummakeys.com/",
+      "https://kummakeys.com/kumma-keys",
+      "https://kummakeys.com/membership",
+      "https://kummakeys.com/request",
+      "https://kummacademy.com/"
+    ]
+  },
+  "group": {
+    "name": "The Kumma Group",
+    "legal_entity": "The Kumma (Pty) Ltd",
+    "founded": "November 2025",
+    "founder": "Sanville Moses, Founder & CEO",
+    "base": "Cape Town, South Africa",
+    "positioning": "Building South Africa's next hospitality brand. Hospitality businesses that own their customer relationship outperform those that rent it from third-party platforms.",
+    "tagline_keys": "The Intelligence of Luxury. Reimagined through AI-powered personalisation.",
+    "brands": {
+      "The Kumma Keys": "Private travel membership and booking platform: member-rate stays, villas, flights, experiences, transfers, venues and concierge access. https://kummakeys.com/",
+      "Kumma Academy": "The Kumma Accelerator: Hotel Ownership Readiness Program (6-Month Accelerator). https://kummacademy.com/",
+      "Kumma Drive": "Shuttle transfers arranged through Kumma Keys.",
+      "Kumma Fund": "Named as part of the group on kummakeys.com.",
+      "Kumma Black Book": "Hand-picked restaurants, coffee spots and trusted local suppliers. 'Nothing is listed because it paid to be.' https://kummakeys.com/black-book"
+    },
+    "partnerships": [
+      "Hotelbeds partnership: access to 300,000+ properties globally, plus transfers, car rentals and experiences",
+      "SATSA member (Southern Africa Tourism Services Association)",
+      "Black Book partner: Carmen Stevens Wines"
+    ],
+    "audiences": [
+      "Local guests (e.g. a weekend escape in Strand)",
+      "South African families (e.g. Mauritius for December)",
+      "Corporate travel (executive travel with a trusted local brand)",
+      "Franchisees (plugging a property into a real distribution network)"
+    ]
+  },
+  "keys": {
+    "promise": "Fly. Arrive. Explore. Unwind. A private travel and booking platform with a real person behind every booking.",
+    "services": ["Stays", "Flights", "Experiences", "Transfers (Kumma Drive)", "Venues & conferences", "Stargazing trails on the West Coast", "Black Book dining and local suppliers"],
+    "values": {
+      "Considered Luxury": "Hand-picked stays, vetted operators and quiet rooms with the right view.",
+      "Transparent Value": "Members see the saving on every booking without hidden mark-ups or surprise resort fees.",
+      "African Roots, Global Reach": "Built for travellers moving between Johannesburg, Lagos, Nairobi, London, Dubai and beyond."
+    },
+    "how_it_works": [
+      "Share the idea: where, when, who with and what matters most. A rough idea is enough.",
+      "Concierge responds within 24 hours with a curated proposal from strategic partners.",
+      "Confirm & travel. Bookings, confirmations and changes are managed for you, with one person to call."
+    ],
+    "featured_property": {
+      "name": "Vygevallei Estate",
+      "location": "West Coast, R27, Western Cape",
+      "description": "A private heritage estate for groups, milestone gatherings, and hosted countryside escapes. Great for team-building retreats.",
+      "url": "https://kummakeys.com/listings/vygevallei-estate"
+    },
+    "request_form_destinations_featured": ["Cape Town", "Sandton", "Nairobi", "Kigali", "Mauritius", "Dubai", "London"],
+    "request_form_fields": ["Full name", "Email", "WhatsApp number", "Nationality (to flag visa requirements)", "Destination", "Meal plan (self-catering / breakfast)", "Check-in", "Check-out", "Adults (18+)", "Children (2-17)", "Infants (under 2)", "Car rental", "Airport / city transfers", "Notes", "POPIA consent"]
+  },
+  "membership": {
+    "how_rates_work": "Published discounts apply when an inquiry uses the same email address as an approved membership application. Staff review every application before discounts or corporate terms are applied. Discounts apply to qualifying inquiries.",
+    "currency": "ZAR",
+    "tiers": [
+      {"name": "Kumma Explorer", "price": "Free", "benefits": ["Curated property browsing", "Waitlist and trip inspiration", "Standard concierge inquiry review", "14-day Black Book trial"]},
+      {"name": "Kumma Key", "price": "R200 per month", "discount_pct": 15, "benefits": ["15% member discount on qualifying inquiries", "Priority concierge review"]},
+      {"name": "Kumma Plus", "price": "R350 per month", "discount_pct": 20, "popular": true, "benefits": ["20% member discount on qualifying inquiries", "Priority concierge review", "Access to up to 3 selected Black Book products"]},
+      {"name": "Kumma Platinum", "price": "R500 per month", "discount_pct": 25, "benefits": ["25% member discount on qualifying inquiries", "Priority venue and group-stay handling", "Full Black Book access"]},
+      {"name": "Kumma Corporate", "price": "Custom, staff-reviewed terms", "benefits": ["Manual corporate terms review", "Group and venue request support", "Centralized concierge handoff"]}
+    ],
+    "apply_url": "https://kummakeys.com/membership",
+    "login_url": "https://kummakeys.com/members/login"
+  },
+  "investment": {
+    "summary": "The Kumma Group gives investors and property owners a direct path into luxury hospitality, from a first franchise property to a multi-generational portfolio.",
+    "partner_types": ["Aspiring hotel owners", "Guesthouse operators", "Diaspora investors", "Impact developers"],
+    "opportunities": [
+      {
+        "name": "West Coast Corridor, Western Cape",
+        "status": "Now accepting investors",
+        "phase": "Phase 1: Seed Capital & Founding Partners, R25M (acquisition, Accelerator Campus & Tortoise Protection Sanctuary launch)",
+        "total_value": "R100M",
+        "published_capital_appreciation": "61%",
+        "model": "Distressed acquisition",
+        "description": "A master-planned sustainable hospitality ecosystem on a prime 2-hectare coastal site near the Berg River Estuary. 24 smart-villas, REIT pipeline, 100% off-grid. 'Beaver Philosophy': luxury tourism, indigenous conservation and local entrepreneurship in one development."
+      },
+      {
+        "name": "West Coast Flagship, near Yzerfontein (R27), Western Cape",
+        "status": "Now accepting investors; site secured, in design phase awaiting plan approval",
+        "phase": "Phase 1 (immediate): Foundational Capital R10M (notarial lease, SG diagrams, EIA & rezoning). Total Phase 1 R30M; Phase 2 R70M",
+        "published_projected_roi": "12-18%",
+        "description": "Landmark 4-star, 50-room boutique hotel, 'Modern West Coast Barn' design, on a 1-hectare site. Off-grid operations with a 20-year notarial lease."
+      }
+    ],
+    "wealth_ascension_map": [
+      {"stage": "01 Entry: Aspiring Ownership", "range": "R150K - R2M", "detail": "First step into hotel co-ownership via franchise, guesthouse or soft-brand affiliation. Begin with the 6-Month Accelerator Programme or a free property assessment."},
+      {"stage": "02-04", "detail": "Further stages lead to a 'Family Office Legacy'. Details are published on thekumma.com."}
+    ],
+    "first_time_hotel_setup": ["Brand identity, positioning and digital presence", "Operational SOPs, staff training and supplier onboarding", "Channel setup: Hotelbeds, Booking.com, Airbnb and direct booking", "Kaya AI Chatbot for 24/7 guest communication", "Revenue forecasting, pricing strategy and monthly performance tracking"],
+    "franchise_entry": "Premium hotel properties across South Africa, from R500K entry.",
+    "pipeline_2030": "Future developments across Africa's strategic tourism nodes, reserved for Kumma Ecosystem partners.",
+    "roi_calculator": "https://kummakeys.com/investors",
+    "book_a_call": "https://calendly.com/admin-thekumma/30min"
+  },
+  "academy": {
+    "name": "The Kumma Accelerator (Kumma Academy)",
+    "program": "Hotel Ownership Readiness Program",
+    "pillars": ["Real estate acumen: evaluate assets, model returns, structure hotel acquisitions", "Curated curriculum: franchise agreements, operations, risk management", "Certification: readiness certificate"],
+    "apply_url": "https://kummacademy.com/sign-up",
+    "programme_url": "https://kummacademy.com/programme"
+  },
+  "contact": {
+    "travel_bookings_email": "bookings@thekumma.co.za",
+    "investment_email": "invest@thekumma.co.za",
+    "phone_whatsapp": "+27 81 409 0818",
+    "whatsapp_link": "https://wa.me/27814090818",
+    "office": "The Kumma Group Offices, Waterfront, Cape Town, 8001",
+    "response_time": "Within 24 hours on business days",
+    "request_a_trip": "https://kummakeys.com/request",
+    "venues_form": "https://kummakeys.com/venues",
+    "linkedin": "https://www.linkedin.com/company/the-kumma-group/",
+    "privacy": "POPIA compliant. https://kummakeys.com/privacy-policy"
+  }
+}

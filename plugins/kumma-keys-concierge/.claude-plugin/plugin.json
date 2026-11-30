@@ -1,0 +1,26 @@
+{
+  "name": "kumma-keys-concierge",
+  "displayName": "Kumma Keys Travel Concierge",
+  "version": "1.0.0",
+  "description": "AI travel concierge for The Kumma Group (thekumma.com) and its Kumma Keys private travel membership (kummakeys.com). Live stays and member deals, membership tiers and savings, trip requests handed to Kumma's human concierge, plus investor and franchise information.",
+  "author": {
+    "name": "The Kumma Group",
+    "email": "bookings@thekumma.co.za",
+    "url": "https://thekumma.com/"
+  },
+  "homepage": "https://kummakeys.com/",
+  "license": "Proprietary",
+  "keywords": [
+    "travel",
+    "concierge",
+    "south-africa",
+    "cape-town",
+    "luxury-travel",
+    "hotels",
+    "membership",
+    "hospitality",
+    "investment",
+    "kumma"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}
