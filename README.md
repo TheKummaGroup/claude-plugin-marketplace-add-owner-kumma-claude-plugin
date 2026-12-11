@@ -39,17 +39,17 @@ The server sends nothing anywhere except plain GET requests to the three Kumma d
 
 ## Install (Claude Code)
 
-After this repo is pushed to GitHub (for example `thekummagroup/claude-plugin`):
+This repo is published at https://github.com/TheKummaGroup/claude-plugin-marketplace-add-owner-kumma-claude-plugin.
 
 ```bash
-claude plugin marketplace add thekummagroup/claude-plugin
+claude plugin marketplace add TheKummaGroup/claude-plugin-marketplace-add-owner-kumma-claude-plugin
 ```
 
 ```bash
 claude plugin install kumma-keys-concierge@kumma
 ```
 
-Or inside Claude Code: `/plugin marketplace add thekummagroup/claude-plugin`, then `/plugin install kumma-keys-concierge@kumma`.
+Or inside Claude Code: `/plugin marketplace add TheKummaGroup/claude-plugin-marketplace-add-owner-kumma-claude-plugin`, then `/plugin install kumma-keys-concierge@kumma`.
 
 Then try:
 

@@ -3,7 +3,7 @@
 The plugin in this repo is step one. Being *found* means showing up wherever people use Claude, so there are four channels, ordered by effort.
 
 ## 1. Publish the plugin (Claude Code users): days
-1. Create a public GitHub repo (e.g. `thekummagroup/claude-plugin`) and push this folder.
+1. ~~Push to GitHub~~ Done: https://github.com/TheKummaGroup/claude-plugin-marketplace-add-owner-kumma-claude-plugin
 2. ~~Add an icon~~ Done: the Kumma Keys logo is at `plugins/kumma-keys-concierge/.claude-plugin/icon.png` (1024×1024). Brand files are in `/brand`.
 3. Run `claude plugin validate . --profile directory` and fix anything it flags.
 4. Submit the plugin to Anthropic's plugin directory (the validator output names the developer portal). Once it's listed, anyone can find it by searching "travel", "South Africa" or "Cape Town".
